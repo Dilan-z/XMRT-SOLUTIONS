@@ -111,11 +111,6 @@ img,svg{ display:block; max-width:100%; }
 
 /* ---------- Hero ---------- */
 .hero{ position:relative; overflow:hidden; padding: 88px 0 96px; }
-.hero::before{
-  content:""; position:absolute; left:-10%; right:-10%; top:94%; height:2px;
-  background: linear-gradient(90deg, transparent, var(--orange) 30%, var(--orange) 70%, transparent);
-  opacity:.55; transform: rotate(-3deg); transform-origin: left;
-}
 .hero-grid{ position:relative; display:grid; grid-template-columns: 1.15fr 0.85fr; gap:48px; align-items:center; }
 .hero h1{ font-size: clamp(36px, 5.2vw, 62px); font-weight:700; line-height:1.05; }
 .hero-sub{ margin-top:24px; max-width:50ch; font-size:19px; color: var(--text-secondary); }
@@ -284,9 +279,6 @@ section{ padding: 88px 0; }
 .rise{ animation: rise .8s cubic-bezier(.2,.7,.2,1) both; animation-delay: var(--d, 0s); }
 @keyframes rise{ from{ opacity:0; transform: translateY(28px); } to{ opacity:1; transform:none; } }
 
-/* orange slash sweeps across the hero */
-.hero::before{ transform-origin:left; animation: slash 1.4s .3s cubic-bezier(.6,.1,.2,1) both; }
-@keyframes slash{ from{ clip-path: inset(0 100% 0 0); } to{ clip-path: inset(0 0 0 0); } }
 
 /* glow pulse behind the X, floating chips */
 .hero-x{ animation: x-in .9s cubic-bezier(.2,.7,.2,1) both, glow 4s 1s ease-in-out infinite; }
